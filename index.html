@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de Placa</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #fff;
+      background: #000; /* fundo preto */
+    }
+
+    .container {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+
+    section {
+      margin-bottom: 80px;
+      background: rgba(255,255,255,0.05);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(6px);
+    }
+
+    h1, h2 {
+      color: #25d366;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* Depoimentos animados */
+    .clientes p {
+      background: rgba(37, 211, 102, 0.2);
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      opacity: 0;
+      transform: translateX(-50px);
+      animation: slideIn 0.8s forwards;
+    }
+
+    .clientes p:nth-child(1) { animation-delay: 0.3s; }
+    .clientes p:nth-child(2) { animation-delay: 0.6s; }
+    .clientes p:nth-child(3) { animation-delay: 0.9s; }
+
+    @keyframes slideIn {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    /* Botão fixo do WhatsApp */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease, background 0.3s ease;
+      z-index: 10;
+    }
+
+    .whatsapp-btn:hover {
+      background: #20ba5b;
+      transform: scale(1.1);
+    }
+
+    .whatsapp-btn img {
+      width: 30px;
+      height: 30px;
+    }
+
+    /* Seção de preços */
+    .precos p {
+      background: rgba(37, 211, 102, 0.2);
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Seção 1: Introdução -->
+    <section>
+      <h1>Consulta de Placa</h1>
+      <p>Consulte informações do veículo de forma rápida e prática. Atendimento confiável e direto pelo WhatsApp.</p>
+    </section>
+
+    <!-- Seção 2: Benefícios -->
+    <section>
+      <h2>Por que usar nosso serviço?</h2>
+      <p>✅ Atendimento rápido e confiável<br>
+         ✅ Consultas 100% seguras<br>
+         ✅ Tire suas dúvidas diretamente no WhatsApp<br>
+         ✅ Sem complicações, sem burocracia</p>
+    </section>
+
+    <!-- Seção 3: Preços -->
+    <section class="precos">
+      <h2>Preços das Consultas</h2>
+      <p>Consulta básica: a partir de R$15</p>
+      <p>Consulta completa: R$30</p>
+      <p>Pacote completo com todos os dados: R$50</p>
+    </section>
+
+    <!-- Seção 4: Depoimentos -->
+    <section class="clientes">
+      <h2>Depoimentos de Clientes</h2>
+      <p>“Serviço rápido e confiável! Recomendo muito.” – João S.</p>
+      <p>“Fiquei satisfeito com a consulta. Atendimento excelente.” – Maria Aparecida.</p>
+      <p>“Resolvi minha dúvida em minutos, super prático!” – lucas hariel.</p>
+    </section>
+
+    <!-- Seção 5: Chamada final -->
+    <section>
+      <h2>Entre em contato agora!</h2>
+      <p>Clique no ícone do WhatsApp no canto inferior direito e fale conosco instantaneamente.</p>
+    </section>
+  </div>
+
+  <!-- Botão do WhatsApp -->
+  <a href="https://wa.me/5511971282356" target="_blank" class="whatsapp-btn">
+    <img src="https://cdn-icons-png.flaticon.com/512/124/124034.png" alt="WhatsApp">
+  </a>
+</body>
+</html>
